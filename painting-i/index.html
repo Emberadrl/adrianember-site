@@ -25,10 +25,11 @@
     .span-both { grid-column: 1 / -1; }
     .span-both img { aspect-ratio: auto; width: 75%; margin: 0 auto; }
     footer { border-top: 1px solid #d5dddd; padding: 28px max(5vw, 24px); text-align: center; font-size: .9rem; }
-    @media (max-width: 640px) {
+        @media (max-width: 640px) {
       .header-inner { align-items: flex-start; flex-direction: column; }
+      main { padding: 24px 16px; }
       .gallery { grid-template-columns: 1fr; gap: 20px; }
-      figure.featured, .bottom-row, .bottom-row:nth-of-type(odd), .bottom-row:nth-of-type(even), .bottom-row.enlarged { width: 100%; margin-left: 0; }
+      .span-both img { width: 100%; }
     }
   </style>
 </head>
